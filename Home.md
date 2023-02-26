@@ -1,4 +1,12 @@
 Welcome to the DSChaosMod wiki!
 
-Navigate to the pages via the sidebar.
+You can navigate to pages covering more specific topics via the sidebar.
+
+## Creating Your Branch
+
+Moving forward, all changes will be done by branching off of `main` and naming your branch after the feature. Ideally, this is the name of an issue. A valid branch might look something like `zulia/14-loading-state` if your username is `zulia` and you're contributing to addressing issue #14 for a `Loading State` feature.
+
+## Submitting a Pull Request
+
+PRs, likewise, should be named after the feature. Using the previous branch and corresponding issue for example, a valid PR title might be `[14] Loading State`. Inside that PR, please make sure to link back to the issue or issues being resolved, and provide a brief description of the changes being made as well as the motivation for those changes.
 
