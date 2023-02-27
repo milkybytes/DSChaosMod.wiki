@@ -6,11 +6,11 @@ You can navigate to pages covering more specific topics via the sidebar.
 
 Moving forward, all changes will be done by branching off of `main` and naming your branch after the feature you are adding or bug you are fixing. Ideally, this matches the name of an issue on the feature or bug, if there isn't one, you should probably open one first and assign yourself to it to let others know it exists and is being worked on. 
 
-A valid branch might look something like `zulia/14-loading-state` if your username is `zulia` and you're contributing to addressing issue #14 for a `Loading State` feature.
+A valid branch might look something like `gwyndolin/14-loading-state` if your username is `gwyndolin` and you're contributing to addressing issue #14 for a `Loading State` feature.
 
 Thus, you should follow the following steps:
 - `git checkout main` and `git pull` to get the latest changes
-- `git checkout -b your-name/issue#-issue-title` or for this example, `git checkout -b zulia/14-loading-state` to checkout your new branch
+- `git checkout -b your-name/issue#-issue-title` or for this example, `git checkout -b gwyndolin/14-loading-state` to checkout your new branch
 
 In the case of no existing issue opened for your branch, or in a case where it might not make sense to open a new issue, simply exclude the issue number from both the branch and PR.
 
