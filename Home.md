@@ -16,7 +16,7 @@ PRs, likewise, should be named after the feature. Using the previous branch and 
 
 The repository is broken up into two major parts, with much of the logic being handled by the server portion.
 
-- TwitchVotingOverlay containing an html file with some basic styling meant to be used as a browser source. In the scripts for this html file is the logic for interacting with the sever part over websockets.
+- TwitchVotingOverlay containing an html file with some basic styling meant to be used as a browser source. In the scripts for this html file is the logic for interacting with the server part over websockets.
 - TwitchVoting Server containing many different handlers that work alongside one another, offering a websocket server that transmits messages to the overlay for display. Inside this server are:
   - Bots containing the base logic for bots such as one for Twitch. As of this writing, the only bot in there is the Twitch bot. Any future platforms such as YouTube or the like should get one under here.
   - ChaosHandler which handles the memory editing portion of the application. Effects are performed by reading/writing to the game's memory via the pymem package.
