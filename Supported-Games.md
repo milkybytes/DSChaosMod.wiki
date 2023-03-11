@@ -12,7 +12,7 @@ Future Games Planned
 
 Game Title | Priority
 --: | :-- 
-Elden Ring | High
+Elden Ring | Low (still receiving frequent updates which could break the app)
 Dark Souls III | High
 Dark Souls II | High
 Dark Souls PTDE | Low
