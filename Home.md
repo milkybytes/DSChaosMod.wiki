@@ -22,14 +22,28 @@ PRs, likewise, should be named after the feature. Using the previous branch and 
 
 The repository is broken up into two major parts, with much of the logic being handled by the server portion.
 
-- **TwitchVotingOverlay** containing an html file with some basic styling meant to be used as a browser source. In the scripts for this html file is the logic for interacting with the server part over websockets.
-- **TwitchVotingServer** containing many different handlers that work alongside one another, offering a websocket server that transmits messages to the overlay for display. Inside this server are:
-  - **Bots** containing the base logic for bots such as one for Twitch. As of this writing, the only bot in there is the Twitch bot. Any future platforms such as YouTube or the like should get one under here.
-  - **ChaosHandler** which handles the memory editing portion of the application. Effects are performed by reading/writing to the game's memory via the pymem package.
-  - **ConfigHandler** for reading/writing to config files for the app, such as user settings for the effects and Twitch integration settings.
-  - **ServerGUI**, containing the files relating the the application's user interface.
-  - **VotingHandler** which handles the actual logic pertaining to the voting state.
-  - **WebsocketHandler** for handling logic as it pertains to the websocket server.
+```js
+DSChaosMod/
+│
+├── TwitchVotingOverlay/ // Contains overlay related code meant to be used as a browser source
+│   ├── index.html // Websocket client and overlay that communicates with server in the app
+│   ├── styles.css
+│
+├── TwitchVotingServer/ // Python based portion of the app that communicates with the source
+│   ├── bots/ // Bots for communicating with Twitch, etc.
+│   ├── chaos/ // Memory manipulation portion of the application
+│   ├── config/ // Contains configurations for the app and games
+│   ├── config_handler/ // Handles loading configurations found in the config directory
+│   ├── gui/ // All components and themes relating to the app's GUI
+│   ├── http_server/ // Temporary http server for adding a connection with twitch
+│   ├── voting/ // Handles all logic as it pertains to voting
+│   ├── websocket/ // Websocket server that communicates with the client in the html file
+│   └── server.py
+│
+├── README.md
+├── LICENSE
+└── ...
+```
   
 All of these parts rely on one another in one way or another, and communicate with each other's modules asynchronously.
 
